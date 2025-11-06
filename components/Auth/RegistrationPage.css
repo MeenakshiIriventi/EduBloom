@@ -1,0 +1,85 @@
+/* Glassmorphic UI styles for RegistrationPage with smooth animations and transitions */
+
+.registration-container {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1rem 2rem 1rem;
+  transition: background-color 0.5s ease;
+}
+
+.registration-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  padding: 2rem 2rem 3rem 2rem;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.registration-card:hover {
+  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.5);
+  transform: translateY(-5px);
+}
+
+.registration-heading {
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+  text-align: center;
+  text-shadow: 0 0 5px rgba(2, 132, 199, 0.7);
+}
+
+.registration-error {
+  color: #f87171;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.registration-button {
+  background: rgba(2, 132, 199, 0.8);
+  color: white;
+  font-weight: 700;
+  padding: 0.65rem;
+  border-radius: 0.5rem;
+  width: 100%;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(2, 132, 199, 0.4);
+}
+
+.registration-button:hover {
+  background: rgba(2, 132, 199, 1);
+  box-shadow: 0 6px 20px rgba(2, 132, 199, 0.7);
+}
+
+.registration-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.registration-footer a {
+  color: rgba(2, 132, 199, 0.9);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.registration-footer a:hover {
+  color: rgba(2, 132, 199, 1);
+  text-decoration: underline;
+}

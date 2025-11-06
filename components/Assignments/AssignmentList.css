@@ -1,0 +1,46 @@
+/* Updated AssignmentList styles to match provided images */
+
+.assignment-list-container {
+  background: linear-gradient(135deg, #f9fafb 0%, #e0e7ff 100%);
+  color: #1f2937;
+  padding: 2rem;
+  border-radius: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.assignment-item {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease;
+  background-color: #fffbe6; /* default to ongoing yellow */
+  border-left: 6px solid #f59e0b; /* orange border */
+  color: #1f2937;
+}
+
+.assignment-item.done {
+  background-color: #ecfdf5; /* light green */
+  border-left-color: #22c55e; /* green border */
+}
+
+.assignment-item.missed {
+  background-color: #fef2f2; /* light red */
+  border-left-color: #ef4444; /* red border */
+}
+
+.assignment-item:hover {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.assignment-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.assignment-details {
+  font-size: 1rem;
+  color: #4b5563;
+}

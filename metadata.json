@@ -1,0 +1,9 @@
+{
+  "name": "EduBloom",
+  "description": "An interactive educational platform that gamifies learning with a virtual plant, offers assignment tracking, live classes, productivity tools, and student analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "prompt": ""
+}
